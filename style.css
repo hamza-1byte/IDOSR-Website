@@ -1,4 +1,7 @@
-
+h3 {
+    color: blue;
+    font-size: 25px;
+}
 body {
     background-color: #f0f0f0;
     font-family: Arial, sans-serif;
